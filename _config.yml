@@ -1,3 +1,43 @@
 markdown: CommonMark
 commonmark:
   options: ["UNSAFE"]
+
+prose:
+  metadata:
+    testpage.html:
+      - name: "event1_title"
+        field:
+          element: "text"
+          label: "Event 1 title"
+      - name: "event1_url"
+        field:
+          element: "text"
+          label: "Event 1 URL"
+      - name: "event1_description"
+        field:
+          element: "textarea"
+          label: "Event 1 description"
+      - name: "event2_title"
+        field:
+          element: "text"
+          label: "Event 2 title"
+      - name: "event2_url"
+        field:
+          element: "text"
+          label: "Event 2 URL"
+      - name: "event2_description"
+        field:
+          element: "textarea"
+          label: "Event 2 description"
+      - name: "event3_title"
+        field:
+          element: "text"
+          label: "Event 3 title"
+      - name: "event3_url"
+        field:
+          element: "text"
+          label: "Event 3 URL"
+      - name: "event3_description"
+        field:
+          element: "textarea"
+          label: "Event 3 description"
