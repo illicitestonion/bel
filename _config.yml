@@ -7,7 +7,6 @@ collections:
     output: false
 
 prose:
-  siteurl: "https://prose.illicitonion.com"
   rooturl: "_events"
   metadata:
     _events:
@@ -30,9 +29,5 @@ prose:
           element: "checkbox"
           label: "Published"
           value: true
-            - name: "layout"
-        field:
-          element: "hidden"
-          value: "event-preview"
   ignore:
     - .gitkeep
