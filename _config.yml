@@ -30,7 +30,7 @@ prose:
           element: "checkbox"
           label: "Published"
           value: true
-      - name: "layout"
+            - name: "layout"
         field:
           element: "hidden"
           value: "event-preview"
