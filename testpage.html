@@ -32,12 +32,12 @@ event1_title: This is where the event 1 title goes - let's start there
             </section>
             <section class="events">
                 <h2>Upcoming Events (test)</h2>
-                {% assign events = site.categories.events | sort: "event_date" %}
+                {% assign events = site.posts | where_exp: "p", "p.categories contains 'events'" | sort: "event_date" %}
                     {% for event in events %}
                         <a href="{{ event.link }}">
                             <article class="event">
                                 <p class="event-info">{{ event.title }} - {{ event.event_date | date: "%-d %B %Y" }}</p>
-                                <p>{{ event.content }}</p>
+                                <p>{{ event.content | remove: "<p>" | remove: "</p>" | strip }}</p>
                             </article>
                         </a>
                     {% endfor %}
