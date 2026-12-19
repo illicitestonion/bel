@@ -8,7 +8,6 @@ collections:
 
 prose:
   rooturl: "_events"
-  body: null
   metadata:
     _events:
       - name: "title"
