@@ -3,6 +3,7 @@ commonmark:
   options: ["UNSAFE"]
 
 prose:
+  rooturl: "_posts/events"
   metadata:
     _posts/events:
       - name: "title"
