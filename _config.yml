@@ -2,10 +2,14 @@ markdown: CommonMark
 commonmark:
   options: ["UNSAFE"]
 
+collections:
+  events:
+    output: false
+
 prose:
-  rooturl: "_posts/events"
+  rooturl: "_events"
   metadata:
-    _posts/events:
+    _events:
       - name: "title"
         field:
           element: "text"
@@ -25,9 +29,5 @@ prose:
           element: "checkbox"
           label: "Published"
           value: true
-      - name: "category"
-        field:
-          element: "hidden"
-          value: "events"
   ignore:
     - .gitkeep
