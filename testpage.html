@@ -32,24 +32,15 @@ event1_title: This is where the event 1 title goes - let's start there
             </section>
             <section class="events">
                 <h2>Upcoming Events (test)</h2>
-                <a href="{{ page.event1_url }}">
-                    <article class="event">
-                        <p class="event-info">{{ page.event1_title }}</p>
-                        <p>{{ page.event1_description }}</p>
-                    </article>
-                </a>
-                <a href="{{ page.event2_url }}">
-                    <article class="event">
-                        <p class="event-info">{{ page.event2_title }}</p>
-                        <p>{{ page.event2_description }}</p>
-                    </article>
-                </a>
-                <a href="{{ page.event3_url }}">
-                    <article class="event">
-                        <p class="event-info">{{ page.event3_title }}</p>
-                        <p>{{ page.event3_description }}</p>
-                    </article>
-                </a>
+                {% assign events = site.categories.events | sort: "event_date" %}
+                    {% for event in events %}
+                        <a href="{{ event.link }}">
+                            <article class="event">
+                                <p class="event-info">{{ event.title }} - {{ event.event_date | date: "%-d %B %Y" }}</p>
+                                <p>{{ event.content }}</p>
+                            </article>
+                        </a>
+                    {% endfor %}
             </section>
             <section class="calls-to-action">
                  <a href="https://substack.com/@breatheeasylondon">

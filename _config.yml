@@ -4,40 +4,27 @@ commonmark:
 
 prose:
   metadata:
-    testpage.html:
-      - name: "event1_title"
+    _posts/events:
+      - name: "title"
         field:
           element: "text"
-          label: "Event 1 title"
-      - name: "event1_url"
+          label: "Event title"
+      - name: "link"
         field:
           element: "text"
-          label: "Event 1 URL"
-      - name: "event1_description"
-        field:
-          element: "textarea"
-          label: "Event 1 description"
-      - name: "event2_title"
+          label: "Event URL"
+          placeholder: "https://"
+      - name: "event_date"
         field:
           element: "text"
-          label: "Event 2 title"
-      - name: "event2_url"
+          label: "Event date"
+          placeholder: "YYYY-MM-DD"
+      - name: "published"
         field:
-          element: "text"
-          label: "Event 2 URL"
-      - name: "event2_description"
+          element: "checkbox"
+          label: "Published"
+          value: true
+      - name: "category"
         field:
-          element: "textarea"
-          label: "Event 2 description"
-      - name: "event3_title"
-        field:
-          element: "text"
-          label: "Event 3 title"
-      - name: "event3_url"
-        field:
-          element: "text"
-          label: "Event 3 URL"
-      - name: "event3_description"
-        field:
-          element: "textarea"
-          label: "Event 3 description"
+          element: "hidden"
+          value: "events"
