@@ -29,3 +29,5 @@ prose:
         field:
           element: "hidden"
           value: "events"
+  ignore:
+    - .gitkeep
